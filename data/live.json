@@ -1352,7 +1352,7 @@
       "year": "Freshman",
       "hometown": "Lafayette, LA",
       "unit": "offense",
-      "headshot": null,
+      "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274277.png",
       "previous": null,
       "previousTeams": [],
       "career": null,
@@ -9135,7 +9135,7 @@
       "year": "Freshman",
       "hometown": "Kissimmee, FL",
       "unit": "defense",
-      "headshot": null,
+      "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5271139.png",
       "previous": null,
       "previousTeams": [],
       "career": {
@@ -13864,7 +13864,7 @@
       "year": "Freshman",
       "hometown": "Montgomery, AL",
       "unit": "defense",
-      "headshot": null,
+      "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5217189.png",
       "previous": null,
       "previousTeams": [],
       "career": {
@@ -17274,7 +17274,7 @@
       "conference": false,
       "venue": "Sanford Stadium",
       "city": "Athens, GA",
-      "status": "upcoming",
+      "status": "live",
       "gtScore": null,
       "oppScore": null,
       "result": null,
@@ -17486,7 +17486,7 @@
           "score": null,
           "result": null,
           "venue": "Stanford Stadium",
-          "status": "upcoming"
+          "status": "live"
         }
       ]
     },
@@ -17665,7 +17665,7 @@
           "score": null,
           "result": null,
           "venue": "Folsom Field",
-          "status": "upcoming"
+          "status": "live"
         }
       ]
     },
@@ -17844,17 +17844,17 @@
           "score": null,
           "result": null,
           "venue": "Sanford Stadium",
-          "status": "upcoming"
+          "status": "live"
         },
         {
           "id": "401869545",
           "date": "2026-12-05",
-          "name": "TBD at Georgia Bulldogs",
+          "name": "Texas Longhorns at Georgia Bulldogs",
           "home": true,
-          "opponent": "TBD",
-          "opponentAbbr": "TBD",
-          "opponentId": "-2",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png",
+          "opponent": "Texas Longhorns",
+          "opponentAbbr": "TEX",
+          "opponentId": "251",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
           "score": null,
           "result": null,
           "venue": "Mercedes-Benz Stadium",
@@ -17867,7 +17867,7 @@
       "name": "Louisville",
       "abbr": "LOU",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-      "record": "8-3",
+      "record": "8-4",
       "conference": "ACC",
       "season": 2026,
       "games": [
@@ -18034,10 +18034,10 @@
           "opponentAbbr": "UK",
           "opponentId": "96",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-          "score": null,
-          "result": null,
+          "score": "21-24",
+          "result": "L",
           "venue": "Kroger Field",
-          "status": "upcoming"
+          "status": "final"
         }
       ]
     },
@@ -18046,7 +18046,7 @@
       "name": "Boston College",
       "abbr": "BC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
-      "record": "5-6",
+      "record": "5-7",
       "conference": "ACC",
       "season": 2026,
       "games": [
@@ -18213,10 +18213,10 @@
           "opponentAbbr": "MIA",
           "opponentId": "2390",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "score": null,
-          "result": null,
+          "score": "11-45",
+          "result": "L",
           "venue": "Hard Rock Stadium",
-          "status": "upcoming"
+          "status": "final"
         }
       ]
     },
@@ -18395,7 +18395,7 @@
           "score": null,
           "result": null,
           "venue": "Allegacy Federal Credit Union Stadium",
-          "status": "upcoming"
+          "status": "live"
         }
       ]
     },
@@ -18574,7 +18574,7 @@
           "score": null,
           "result": null,
           "venue": "Allegacy Federal Credit Union Stadium",
-          "status": "upcoming"
+          "status": "live"
         },
         {
           "id": "401858318",
@@ -18946,7 +18946,7 @@
           "score": null,
           "result": null,
           "venue": "Memorial Stadium (Clemson, SC)",
-          "status": "upcoming"
+          "status": "live"
         }
       ]
     },
@@ -19125,7 +19125,7 @@
           "score": null,
           "result": null,
           "venue": "Lane Stadium",
-          "status": "upcoming"
+          "status": "live"
         }
       ]
     },
@@ -19309,12 +19309,12 @@
         {
           "id": "401934104",
           "date": "2026-12-05",
-          "name": "TBA  at Mercer Bears",
+          "name": "North Dakota Fighting Hawks at Mercer Bears",
           "home": true,
-          "opponent": "TBA",
-          "opponentAbbr": "TBA",
-          "opponentId": "112350",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112350.png",
+          "opponent": "North Dakota Fighting Hawks",
+          "opponentAbbr": "UND",
+          "opponentId": "155",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
           "score": null,
           "result": null,
           "venue": "Five Star Stadium",
@@ -19515,8 +19515,8 @@
           "shortName": "Miami",
           "abbr": "MIA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "overall": "10-1",
-          "conference": "8-0"
+          "overall": "11-1",
+          "conference": "9-0"
         },
         {
           "id": "154",
@@ -19533,7 +19533,7 @@
           "shortName": "Louisville",
           "abbr": "LOU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-          "overall": "8-3",
+          "overall": "8-4",
           "conference": "7-2"
         },
         {
@@ -19600,21 +19600,12 @@
           "conference": "3-5"
         },
         {
-          "id": "103",
-          "name": "Boston College Eagles",
-          "shortName": "Boston College",
-          "abbr": "BC",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
-          "overall": "5-6",
-          "conference": "3-4"
-        },
-        {
-          "id": "152",
-          "name": "NC State Wolfpack",
-          "shortName": "NC State",
-          "abbr": "NCSU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-          "overall": "5-6",
+          "id": "153",
+          "name": "North Carolina Tar Heels",
+          "shortName": "North Carolina",
+          "abbr": "UNC",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+          "overall": "6-6",
           "conference": "3-5"
         },
         {
@@ -19623,7 +19614,16 @@
           "shortName": "Florida St",
           "abbr": "FSU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-          "overall": "5-6",
+          "overall": "5-7",
+          "conference": "3-5"
+        },
+        {
+          "id": "103",
+          "name": "Boston College Eagles",
+          "shortName": "Boston College",
+          "abbr": "BC",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
+          "overall": "5-7",
           "conference": "3-5"
         },
         {
@@ -19632,17 +19632,17 @@
           "shortName": "Syracuse",
           "abbr": "SYR",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-          "overall": "5-6",
+          "overall": "5-7",
           "conference": "3-6"
         },
         {
-          "id": "153",
-          "name": "North Carolina Tar Heels",
-          "shortName": "North Carolina",
-          "abbr": "UNC",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-          "overall": "5-6",
-          "conference": "2-5"
+          "id": "152",
+          "name": "NC State Wolfpack",
+          "shortName": "NC State",
+          "abbr": "NCSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+          "overall": "5-7",
+          "conference": "3-6"
         },
         {
           "id": "25",
@@ -19665,10 +19665,10 @@
       ]
     },
     "national": {
-      "id": "2",
-      "poll": "AFCA Coaches Poll",
-      "shortName": "AFCA Coaches Poll",
-      "label": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 13",
+      "id": "1",
+      "poll": "AP Top 25",
+      "shortName": "AP Poll",
+      "label": "2026 NCAA Football Rankings - AP Poll Week 13",
       "note": "2026 polls · records reset with the new season",
       "entries": [
         {
@@ -19679,7 +19679,7 @@
           "abbr": "UGA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
           "record": "10-1",
-          "points": 1811
+          "points": 1711
         },
         {
           "rank": 2,
@@ -19689,7 +19689,7 @@
           "abbr": "UTAH",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
           "record": "11-0",
-          "points": 1755
+          "points": 1662
         },
         {
           "rank": 3,
@@ -19699,37 +19699,37 @@
           "abbr": "ND",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
           "record": "10-1",
-          "points": 1668
+          "points": 1591
         },
         {
           "rank": 4,
-          "previous": 6,
+          "previous": 5,
           "id": "2390",
           "name": "Hurricanes",
           "abbr": "MIA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
           "record": "10-1",
-          "points": 1569
+          "points": 1491
         },
         {
           "rank": 5,
-          "previous": 7,
-          "id": "333",
-          "name": "Crimson Tide",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-          "record": "9-2",
-          "points": 1465
-        },
-        {
-          "rank": 6,
           "previous": 8,
           "id": "251",
           "name": "Longhorns",
           "abbr": "TEX",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
           "record": "9-2",
-          "points": 1444
+          "points": 1392
+        },
+        {
+          "rank": 6,
+          "previous": 7,
+          "id": "333",
+          "name": "Crimson Tide",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+          "record": "9-2",
+          "points": 1352
         },
         {
           "rank": 7,
@@ -19739,7 +19739,7 @@
           "abbr": "TENN",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
           "record": "9-2",
-          "points": 1345
+          "points": 1317
         },
         {
           "rank": 8,
@@ -19749,7 +19749,7 @@
           "abbr": "WAKE",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
           "record": "10-1",
-          "points": 1320
+          "points": 1264
         },
         {
           "rank": 9,
@@ -19759,7 +19759,7 @@
           "abbr": "TTU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
           "record": "10-1",
-          "points": 1230
+          "points": 1166
         },
         {
           "rank": 10,
@@ -19769,7 +19769,7 @@
           "abbr": "UCLA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
           "record": "10-1",
-          "points": 1211
+          "points": 1156
         },
         {
           "rank": 11,
@@ -19779,17 +19779,17 @@
           "abbr": "BYU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
           "record": "9-2",
-          "points": 1094
+          "points": 1030
         },
         {
           "rank": 12,
-          "previous": 5,
+          "previous": 6,
           "id": "84",
           "name": "Hoosiers",
           "abbr": "IU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
           "record": "9-2",
-          "points": 1058
+          "points": 958
         },
         {
           "rank": 13,
@@ -19799,7 +19799,7 @@
           "abbr": "IOWA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
           "record": "9-2",
-          "points": 993
+          "points": 912
         },
         {
           "rank": 14,
@@ -19809,126 +19809,126 @@
           "abbr": "ORE",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
           "record": "8-3",
-          "points": 905
+          "points": 865
         },
         {
           "rank": 15,
-          "previous": 19,
+          "previous": 18,
           "id": "30",
           "name": "Trojans",
           "abbr": "USC",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
           "record": "8-3",
-          "points": 720
+          "points": 699
         },
         {
           "rank": 16,
-          "previous": 20,
+          "previous": 19,
           "id": "12",
           "name": "Wildcats",
           "abbr": "ARIZ",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
           "record": "8-3",
-          "points": 659
+          "points": 665
         },
         {
           "rank": 17,
-          "previous": 21,
+          "previous": 20,
           "id": "248",
           "name": "Cougars",
           "abbr": "HOU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
           "record": "8-3",
-          "points": 571
+          "points": 570
         },
         {
           "rank": 18,
-          "previous": 22,
+          "previous": 21,
           "id": "97",
           "name": "Cardinals",
           "abbr": "LOU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
           "record": "8-3",
-          "points": 564
+          "points": 565
         },
         {
           "rank": 19,
-          "previous": 16,
-          "id": "145",
-          "name": "Rebels",
-          "abbr": "MISS",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-          "record": "7-4",
-          "points": 485
-        },
-        {
-          "rank": 20,
-          "previous": 25,
-          "id": "57",
-          "name": "Gators",
-          "abbr": "FLA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-          "record": "7-4",
-          "points": 294
-        },
-        {
-          "rank": 21,
-          "previous": 15,
-          "id": "68",
-          "name": "Broncos",
-          "abbr": "BOIS",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-          "record": "9-2",
-          "points": 230
-        },
-        {
-          "rank": 22,
           "previous": 0,
           "id": "201",
           "name": "Sooners",
           "abbr": "OU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
           "record": "7-4",
+          "points": 341
+        },
+        {
+          "rank": 20,
+          "previous": 23,
+          "id": "57",
+          "name": "Gators",
+          "abbr": "FLA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "record": "7-4",
+          "points": 310
+        },
+        {
+          "rank": 21,
+          "previous": 22,
+          "id": "2335",
+          "name": "Flames",
+          "abbr": "LIB",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+          "record": "10-1",
+          "points": 294
+        },
+        {
+          "rank": 22,
+          "previous": 15,
+          "id": "68",
+          "name": "Broncos",
+          "abbr": "BOIS",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+          "record": "9-2",
           "points": 207
         },
         {
           "rank": 23,
+          "previous": 25,
+          "id": "145",
+          "name": "Rebels",
+          "abbr": "MISS",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+          "record": "7-4",
+          "points": 200
+        },
+        {
+          "rank": 24,
           "previous": 0,
           "id": "142",
           "name": "Tigers",
           "abbr": "MIZ",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
           "record": "7-4",
-          "points": 187
-        },
-        {
-          "rank": 24,
-          "previous": 0,
-          "id": "2335",
-          "name": "Flames",
-          "abbr": "LIB",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-          "record": "10-1",
-          "points": 171
+          "points": 125
         },
         {
           "rank": 25,
-          "previous": 18,
-          "id": "96",
-          "name": "Wildcats",
-          "abbr": "UK",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+          "previous": 16,
+          "id": "194",
+          "name": "Buckeyes",
+          "abbr": "OSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
           "record": "7-4",
-          "points": 155
+          "points": 112
         }
       ]
     },
     "polls": [
       {
-        "id": "2",
-        "poll": "AFCA Coaches Poll",
-        "shortName": "AFCA Coaches Poll",
-        "label": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 13",
+        "id": "1",
+        "poll": "AP Top 25",
+        "shortName": "AP Poll",
+        "label": "2026 NCAA Football Rankings - AP Poll Week 13",
         "note": "2026 polls · records reset with the new season",
         "entries": [
           {
@@ -19939,7 +19939,7 @@
             "abbr": "UGA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
             "record": "10-1",
-            "points": 1811
+            "points": 1711
           },
           {
             "rank": 2,
@@ -19949,7 +19949,7 @@
             "abbr": "UTAH",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
             "record": "11-0",
-            "points": 1755
+            "points": 1662
           },
           {
             "rank": 3,
@@ -19959,37 +19959,37 @@
             "abbr": "ND",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
             "record": "10-1",
-            "points": 1668
+            "points": 1591
           },
           {
             "rank": 4,
-            "previous": 6,
+            "previous": 5,
             "id": "2390",
             "name": "Hurricanes",
             "abbr": "MIA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
             "record": "10-1",
-            "points": 1569
+            "points": 1491
           },
           {
             "rank": 5,
-            "previous": 7,
-            "id": "333",
-            "name": "Crimson Tide",
-            "abbr": "ALA",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-            "record": "9-2",
-            "points": 1465
-          },
-          {
-            "rank": 6,
             "previous": 8,
             "id": "251",
             "name": "Longhorns",
             "abbr": "TEX",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
             "record": "9-2",
-            "points": 1444
+            "points": 1392
+          },
+          {
+            "rank": 6,
+            "previous": 7,
+            "id": "333",
+            "name": "Crimson Tide",
+            "abbr": "ALA",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+            "record": "9-2",
+            "points": 1352
           },
           {
             "rank": 7,
@@ -19999,7 +19999,7 @@
             "abbr": "TENN",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
             "record": "9-2",
-            "points": 1345
+            "points": 1317
           },
           {
             "rank": 8,
@@ -20009,7 +20009,7 @@
             "abbr": "WAKE",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
             "record": "10-1",
-            "points": 1320
+            "points": 1264
           },
           {
             "rank": 9,
@@ -20019,7 +20019,7 @@
             "abbr": "TTU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
             "record": "10-1",
-            "points": 1230
+            "points": 1166
           },
           {
             "rank": 10,
@@ -20029,7 +20029,7 @@
             "abbr": "UCLA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
             "record": "10-1",
-            "points": 1211
+            "points": 1156
           },
           {
             "rank": 11,
@@ -20039,17 +20039,17 @@
             "abbr": "BYU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
             "record": "9-2",
-            "points": 1094
+            "points": 1030
           },
           {
             "rank": 12,
-            "previous": 5,
+            "previous": 6,
             "id": "84",
             "name": "Hoosiers",
             "abbr": "IU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
             "record": "9-2",
-            "points": 1058
+            "points": 958
           },
           {
             "rank": 13,
@@ -20059,7 +20059,7 @@
             "abbr": "IOWA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
             "record": "9-2",
-            "points": 993
+            "points": 912
           },
           {
             "rank": 14,
@@ -20069,117 +20069,117 @@
             "abbr": "ORE",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
             "record": "8-3",
-            "points": 905
+            "points": 865
           },
           {
             "rank": 15,
-            "previous": 19,
+            "previous": 18,
             "id": "30",
             "name": "Trojans",
             "abbr": "USC",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
             "record": "8-3",
-            "points": 720
+            "points": 699
           },
           {
             "rank": 16,
-            "previous": 20,
+            "previous": 19,
             "id": "12",
             "name": "Wildcats",
             "abbr": "ARIZ",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
             "record": "8-3",
-            "points": 659
+            "points": 665
           },
           {
             "rank": 17,
-            "previous": 21,
+            "previous": 20,
             "id": "248",
             "name": "Cougars",
             "abbr": "HOU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
             "record": "8-3",
-            "points": 571
+            "points": 570
           },
           {
             "rank": 18,
-            "previous": 22,
+            "previous": 21,
             "id": "97",
             "name": "Cardinals",
             "abbr": "LOU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
             "record": "8-3",
-            "points": 564
+            "points": 565
           },
           {
             "rank": 19,
-            "previous": 16,
-            "id": "145",
-            "name": "Rebels",
-            "abbr": "MISS",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-            "record": "7-4",
-            "points": 485
-          },
-          {
-            "rank": 20,
-            "previous": 25,
-            "id": "57",
-            "name": "Gators",
-            "abbr": "FLA",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-            "record": "7-4",
-            "points": 294
-          },
-          {
-            "rank": 21,
-            "previous": 15,
-            "id": "68",
-            "name": "Broncos",
-            "abbr": "BOIS",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-            "record": "9-2",
-            "points": 230
-          },
-          {
-            "rank": 22,
             "previous": 0,
             "id": "201",
             "name": "Sooners",
             "abbr": "OU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
             "record": "7-4",
+            "points": 341
+          },
+          {
+            "rank": 20,
+            "previous": 23,
+            "id": "57",
+            "name": "Gators",
+            "abbr": "FLA",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+            "record": "7-4",
+            "points": 310
+          },
+          {
+            "rank": 21,
+            "previous": 22,
+            "id": "2335",
+            "name": "Flames",
+            "abbr": "LIB",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+            "record": "10-1",
+            "points": 294
+          },
+          {
+            "rank": 22,
+            "previous": 15,
+            "id": "68",
+            "name": "Broncos",
+            "abbr": "BOIS",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+            "record": "9-2",
             "points": 207
           },
           {
             "rank": 23,
+            "previous": 25,
+            "id": "145",
+            "name": "Rebels",
+            "abbr": "MISS",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+            "record": "7-4",
+            "points": 200
+          },
+          {
+            "rank": 24,
             "previous": 0,
             "id": "142",
             "name": "Tigers",
             "abbr": "MIZ",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
             "record": "7-4",
-            "points": 187
-          },
-          {
-            "rank": 24,
-            "previous": 0,
-            "id": "2335",
-            "name": "Flames",
-            "abbr": "LIB",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-            "record": "10-1",
-            "points": 171
+            "points": 125
           },
           {
             "rank": 25,
-            "previous": 18,
-            "id": "96",
-            "name": "Wildcats",
-            "abbr": "UK",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+            "previous": 16,
+            "id": "194",
+            "name": "Buckeyes",
+            "abbr": "OSU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
             "record": "7-4",
-            "points": 155
+            "points": 112
           }
         ]
       },
@@ -20617,10 +20617,10 @@
   },
   "polls": [
     {
-      "id": "2",
-      "poll": "AFCA Coaches Poll",
-      "shortName": "AFCA Coaches Poll",
-      "label": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 13",
+      "id": "1",
+      "poll": "AP Top 25",
+      "shortName": "AP Poll",
+      "label": "2026 NCAA Football Rankings - AP Poll Week 13",
       "note": "2026 polls · records reset with the new season",
       "entries": [
         {
@@ -20631,7 +20631,7 @@
           "abbr": "UGA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
           "record": "10-1",
-          "points": 1811
+          "points": 1711
         },
         {
           "rank": 2,
@@ -20641,7 +20641,7 @@
           "abbr": "UTAH",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
           "record": "11-0",
-          "points": 1755
+          "points": 1662
         },
         {
           "rank": 3,
@@ -20651,37 +20651,37 @@
           "abbr": "ND",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
           "record": "10-1",
-          "points": 1668
+          "points": 1591
         },
         {
           "rank": 4,
-          "previous": 6,
+          "previous": 5,
           "id": "2390",
           "name": "Hurricanes",
           "abbr": "MIA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
           "record": "10-1",
-          "points": 1569
+          "points": 1491
         },
         {
           "rank": 5,
-          "previous": 7,
-          "id": "333",
-          "name": "Crimson Tide",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-          "record": "9-2",
-          "points": 1465
-        },
-        {
-          "rank": 6,
           "previous": 8,
           "id": "251",
           "name": "Longhorns",
           "abbr": "TEX",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
           "record": "9-2",
-          "points": 1444
+          "points": 1392
+        },
+        {
+          "rank": 6,
+          "previous": 7,
+          "id": "333",
+          "name": "Crimson Tide",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+          "record": "9-2",
+          "points": 1352
         },
         {
           "rank": 7,
@@ -20691,7 +20691,7 @@
           "abbr": "TENN",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
           "record": "9-2",
-          "points": 1345
+          "points": 1317
         },
         {
           "rank": 8,
@@ -20701,7 +20701,7 @@
           "abbr": "WAKE",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
           "record": "10-1",
-          "points": 1320
+          "points": 1264
         },
         {
           "rank": 9,
@@ -20711,7 +20711,7 @@
           "abbr": "TTU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
           "record": "10-1",
-          "points": 1230
+          "points": 1166
         },
         {
           "rank": 10,
@@ -20721,7 +20721,7 @@
           "abbr": "UCLA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
           "record": "10-1",
-          "points": 1211
+          "points": 1156
         },
         {
           "rank": 11,
@@ -20731,17 +20731,17 @@
           "abbr": "BYU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
           "record": "9-2",
-          "points": 1094
+          "points": 1030
         },
         {
           "rank": 12,
-          "previous": 5,
+          "previous": 6,
           "id": "84",
           "name": "Hoosiers",
           "abbr": "IU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
           "record": "9-2",
-          "points": 1058
+          "points": 958
         },
         {
           "rank": 13,
@@ -20751,7 +20751,7 @@
           "abbr": "IOWA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
           "record": "9-2",
-          "points": 993
+          "points": 912
         },
         {
           "rank": 14,
@@ -20761,117 +20761,117 @@
           "abbr": "ORE",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
           "record": "8-3",
-          "points": 905
+          "points": 865
         },
         {
           "rank": 15,
-          "previous": 19,
+          "previous": 18,
           "id": "30",
           "name": "Trojans",
           "abbr": "USC",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
           "record": "8-3",
-          "points": 720
+          "points": 699
         },
         {
           "rank": 16,
-          "previous": 20,
+          "previous": 19,
           "id": "12",
           "name": "Wildcats",
           "abbr": "ARIZ",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
           "record": "8-3",
-          "points": 659
+          "points": 665
         },
         {
           "rank": 17,
-          "previous": 21,
+          "previous": 20,
           "id": "248",
           "name": "Cougars",
           "abbr": "HOU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
           "record": "8-3",
-          "points": 571
+          "points": 570
         },
         {
           "rank": 18,
-          "previous": 22,
+          "previous": 21,
           "id": "97",
           "name": "Cardinals",
           "abbr": "LOU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
           "record": "8-3",
-          "points": 564
+          "points": 565
         },
         {
           "rank": 19,
-          "previous": 16,
-          "id": "145",
-          "name": "Rebels",
-          "abbr": "MISS",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-          "record": "7-4",
-          "points": 485
-        },
-        {
-          "rank": 20,
-          "previous": 25,
-          "id": "57",
-          "name": "Gators",
-          "abbr": "FLA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-          "record": "7-4",
-          "points": 294
-        },
-        {
-          "rank": 21,
-          "previous": 15,
-          "id": "68",
-          "name": "Broncos",
-          "abbr": "BOIS",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-          "record": "9-2",
-          "points": 230
-        },
-        {
-          "rank": 22,
           "previous": 0,
           "id": "201",
           "name": "Sooners",
           "abbr": "OU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
           "record": "7-4",
+          "points": 341
+        },
+        {
+          "rank": 20,
+          "previous": 23,
+          "id": "57",
+          "name": "Gators",
+          "abbr": "FLA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "record": "7-4",
+          "points": 310
+        },
+        {
+          "rank": 21,
+          "previous": 22,
+          "id": "2335",
+          "name": "Flames",
+          "abbr": "LIB",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+          "record": "10-1",
+          "points": 294
+        },
+        {
+          "rank": 22,
+          "previous": 15,
+          "id": "68",
+          "name": "Broncos",
+          "abbr": "BOIS",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+          "record": "9-2",
           "points": 207
         },
         {
           "rank": 23,
+          "previous": 25,
+          "id": "145",
+          "name": "Rebels",
+          "abbr": "MISS",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+          "record": "7-4",
+          "points": 200
+        },
+        {
+          "rank": 24,
           "previous": 0,
           "id": "142",
           "name": "Tigers",
           "abbr": "MIZ",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
           "record": "7-4",
-          "points": 187
-        },
-        {
-          "rank": 24,
-          "previous": 0,
-          "id": "2335",
-          "name": "Flames",
-          "abbr": "LIB",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-          "record": "10-1",
-          "points": 171
+          "points": 125
         },
         {
           "rank": 25,
-          "previous": 18,
-          "id": "96",
-          "name": "Wildcats",
-          "abbr": "UK",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+          "previous": 16,
+          "id": "194",
+          "name": "Buckeyes",
+          "abbr": "OSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
           "record": "7-4",
-          "points": 155
+          "points": 112
         }
       ]
     },
@@ -21137,107 +21137,107 @@
   ],
   "news": [
     {
-      "id": "ramblinwreck-com-news-2026-11-22-clean-old-fashioned-hate-set-for-330-pm",
-      "headline": "Clean, Old-Fashioned Hate Set for 3:30 p.m.",
-      "description": "Jackets, Bulldogs to square off on ABC",
-      "url": "https://ramblinwreck.com/news/2026/11/22/clean-old-fashioned-hate-set-for-330-pm",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-22T13:31:28.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/XwC8aTS5jcXiyrAivvvgk8UfyOEU4pr7KlrB04iOmxw/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzIyL21kb1Fja0F2Nm5KZWpLWDEyUWdRb1pDUjViWHY2a2RaT3NlZW1wS1kuanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-college-football-story-page-gamedayfinal112126-week-12-top-games-hi",
-      "headline": "Chaos takes over the Big Ten: UCLA, Indiana and Ohio State all lose in Week 12",
-      "description": "UCLA, Indiana and Ohio State all lost to unranked teams in a year where parity is the ever-present theme.",
-      "url": "https://www.espn.com/college-football/story/_/page/gamedayfinal112126/week-12-top-games-highlights-takeaways",
-      "source": "ESPN",
-      "published": "2026-11-22T07:25:49.000Z",
-      "image": "https://a.espncdn.com/photo/2026/1122/r1749447_608x342_16-9.jpg",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-ncf-recap-gameid-401858310",
-      "headline": "Gio Lopez rushes for two scores and throws two more as Wake Forest beats Georgia Tech 50-29",
+      "id": "www-espn-com-ncb-recap-gameid-401920310",
+      "headline": "Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77",
       "description": "",
-      "url": "http://www.espn.com/ncf/recap?gameId=401858310",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920310",
       "source": "ESPN",
-      "published": "2026-11-22T03:49:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401858310.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-11-28T21:26:32.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920310.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-21-fb-recap-wf-26",
-      "headline": "Miscues Too Much to Overcome in Loss to No. 10 Wake Forest",
-      "description": "Despite 289 rushing yards, turnovers and explosive plays doom Jackets in defeat",
-      "url": "https://ramblinwreck.com/news/2026/11/21/fb-recap-wf-26",
+      "id": "ramblinwreck-com-news-2026-11-28-photos-fb-cofh-26",
+      "headline": "PHOTOS: 120th Edition of Clean, Old-Fashioned Hate",
+      "description": "Danny Karnik, Glenn Ingram and Michael Nance photos",
+      "url": "https://ramblinwreck.com/news/2026/11/28/photos-fb-cofh-26",
       "source": "Georgia Tech Athletics",
-      "published": "2026-11-21T20:50:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/Yq6BUTmpaIRRYsVvMcZzE3pOR_jHHa6AsU2p2N8agsc/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzIxL1hqd3hsZDcxbW5wbGJXSUJkZnRlbXUzZ3FmSzdEQzZMUGtiejF4aVQuanBn.jpg",
+      "published": "2026-11-28T20:30:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/osMp0TQj68XmAz06NMpMA-7IT_-nm2JNFu2LEIqouDU/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI4L0JKNktSTHlKaVNYa09STmJGWlpCV2xsSHZoQ01UZVZ4S3UyUEZweUkuanBn.jpg",
       "tag": "Program"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-21-photos-fb-wf-26",
-      "headline": "PHOTOS: Football vs. No. 10 Wake Forest",
-      "description": "Danny Karnik photos",
-      "url": "https://ramblinwreck.com/news/2026/11/21/photos-fb-wf-26",
+      "id": "ramblinwreck-com-news-2026-11-28-football-gameday-live",
+      "headline": "Football Gameday Live",
+      "description": "Follow along during the game with links to live audio, stats, and more",
+      "url": "https://ramblinwreck.com/news/2026/11/28/football-gameday-live",
       "source": "Georgia Tech Athletics",
-      "published": "2026-11-21T14:59:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/KPmvjKEjCyHnTYNYIURMQBWojS4JLO86mSbwQX7--jE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzIxL3ZiaEJsZ0ZrREFIS3pFNFJJRG5SSTVVY2VpaElOVVdHV2habnF6RDQuanBn.jpg",
+      "published": "2026-11-28T18:30:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/-X53xy3zFDbGbmjO8Hs4bU2J6ddvFUed-I22Xrs_oHE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI2LzJvdHgweTFYVGRZQU83ZUo5WHlacU4xaEdsaEtvam9nZ0M1V29UOHQuanBn.jpg",
       "tag": "Program"
     },
     {
-      "id": "www-espn-com-ncb-recap-gameid-401906784",
-      "headline": "Catchings scores 19, Stagg adds 17; Georgia beats Georgia Tech for 4th straight time, 88-82",
+      "id": "www-espn-com-ncb-preview-gameid-401920310",
+      "headline": "Thomas leads Alcorn State against Georgia Tech after 24-point performance",
       "description": "",
-      "url": "http://www.espn.com/ncb/recap?gameId=401906784",
+      "url": "http://www.espn.com/ncb/preview?gameId=401920310",
       "source": "ESPN",
-      "published": "2026-11-21T05:06:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906784.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-11-28T09:45:42.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920310.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-20-the-last-word-before-gm-1126",
-      "headline": "The Last Word Before Game 11 vs. No. 10 Wake Forest",
-      "description": "Tech hosts No. 10 Wake Forest on Senior Day (Saturday - Noon on ESPN)",
-      "url": "https://ramblinwreck.com/news/2026/11/20/the-last-word-before-gm-1126",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-21T03:50:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/sqEqb2vHkEwZE7ipVyab9qEYTeVNhMOk2EKFtxY3sXw/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzIwL28wNW1kdDMyeWRHb2ppamc2MjVjTXlSUWc0VTg5Q1A5SFg0UG9OQUEuanBn.jpg",
-      "tag": "Opener"
+      "id": "www-espn-com-ncw-recap-gameid-401913719",
+      "headline": "Grant, Wooten scored 20 each and No. 15 TCU women rally in 4th quarter to beat Georgia Tech 75-66",
+      "description": "",
+      "url": "http://www.espn.com/ncw/recap?gameId=401913719",
+      "source": "ESPN",
+      "published": "2026-11-27T21:32:32.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/womens-college-basketball/events/401913719.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-20-sting-em-snacks-launches-on-the-flats-pre-order",
-      "headline": "Sting 'Em Snacks Launches on The Flats, Pre-Orders Available",
-      "description": "New line of Sting ‘Em Snacks now available at concession areas across Tech athletics facilities",
-      "url": "https://ramblinwreck.com/news/2026/11/20/sting-em-snacks-launches-on-the-flats-pre-orders-available",
+      "id": "ramblinwreck-com-news-2026-11-27-the-last-word-before-gm-1226",
+      "headline": "The Last Word Before Clean, Old-Fashioned Hate",
+      "description": "The 120th Edition of Clean, Ole-Fashioned Hate kicks off Saturday at 3:30 on ABC",
+      "url": "https://ramblinwreck.com/news/2026/11/27/the-last-word-before-gm-1226",
       "source": "Georgia Tech Athletics",
-      "published": "2026-11-20T20:00:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/bAAo1nIH7vPa5pAXRWSzO61fk3sEu-7YVjgc3ihwQWs/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzIwLzJ0Q0ZiQldIQ1U3SXRWbDVmdjlURmFseTd1WFNZakw2RmhneDlMQVEuanBn.jpg",
+      "published": "2026-11-27T19:00:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/cPoCgdeFMc7GolMpoVLFtAPmsozg-uUlb6LzF9eGRF8/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI3L0pFa2ppblBwMU9DUGNzVlhXU05INkJUS25JTWc5SUFEVXhrcmxVR3YuanBn.jpg",
       "tag": "Program"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-19-georgia-tech-football-unveils-week-12-uniforms",
-      "headline": "Georgia Tech Football Unveils Week 12 Uniforms",
-      "description": "The Jackets are going all white for Senior Day against No. 10 Wake Forest",
-      "url": "https://ramblinwreck.com/news/2026/11/19/georgia-tech-football-unveils-week-12-uniforms",
+      "id": "ramblinwreck-com-news-2026-11-26-georgia-tech-football-reveals-cofh-uniforms",
+      "headline": "Georgia Tech Football Reveals COFH Uniforms",
+      "description": "The Yellow Jackets wear Gold, White, Gold for Clean, Old-Fashioned Hate.",
+      "url": "https://ramblinwreck.com/news/2026/11/26/georgia-tech-football-reveals-cofh-uniforms",
       "source": "Georgia Tech Athletics",
-      "published": "2026-11-19T22:00:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/vv-iwuMrWXz6kdWnzBYsS98HdedloTCc0ZSwma5xMCw/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzE5L2k5TmloQWN5enpWZ1d2cUtpSWxPbUwwR2E2MkkyZXd1S1g1c1hwU3MuanBn.jpg",
+      "published": "2026-11-26T22:00:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/HkQvyFC_KVSksXK0eINcxWu35LntLYgMLRi9bSD-gg0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI2L0g1dHhpelFmb0JyakpSdElkdTZwYmU2emRNbjl4UEtiZkppSDhCREsuanBn.jpg",
       "tag": "Program"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-19-inside-the-chart-signing-off",
-      "headline": "Inside The Chart: Signing Off",
-      "description": "Saturday marks the home farewell for Kyle Efford, Georgia Tech’s legendarily tough linebacker",
-      "url": "https://ramblinwreck.com/news/2026/11/19/inside-the-chart-signing-off",
+      "id": "ramblinwreck-com-news-2026-11-26-inside-the-chart-the-road-home",
+      "headline": "Inside The Chart: The Road Home",
+      "description": "Justice Haynes has found the two things that have fulfilled him the most his senior season: health and home",
+      "url": "https://ramblinwreck.com/news/2026/11/26/inside-the-chart-the-road-home",
       "source": "Georgia Tech Athletics",
-      "published": "2026-11-19T21:54:36.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/1cTYqL5duF7g8uEhSIoJx9zHM8h6aOm5DQf2qOR37pI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzE5L2J0RzY2VjRLNkxJM0prYmhLZEVlSDdXNUQ4WXlEVklSZ2pYQjN3UGcuanBn.jpg",
+      "published": "2026-11-26T17:15:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/6lJ7M4TUV-nDrWuQy7P7sW3O0TZTGuCZ3HF-cLJVlNY/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI2L2ZpekpmbmpJMDZyckhqenRHSFE0ZjA0MnZ2aVRNV0pKN2VUSkdWakQuanBn.jpg",
       "tag": "Program"
+    },
+    {
+      "id": "www-espn-com-ncf-preview-gameid-401856760",
+      "headline": "No. 1 Georgia is looking to extend 8-game winning streak against Georgia Tech in state rivalry",
+      "description": "",
+      "url": "http://www.espn.com/ncf/preview?gameId=401856760",
+      "source": "ESPN",
+      "published": "2026-11-25T14:19:42.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401856760.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-college-football-story-id-50584732-wake-forest-georgia-tech-viral-c",
+      "headline": "Viral couple from Wake Forest-Georgia Tech game speaks on 'Today' show",
+      "description": "",
+      "url": "https://www.espn.com/college-football/story/_/id/50584732/wake-forest-georgia-tech-viral-couple-speaks",
+      "source": "ESPN",
+      "published": "2026-11-25T04:21:32.000Z",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750710_608x342_16-9.png",
+      "tag": "ESPN"
     }
   ],
-  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-22",
+  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-28",
   "sources": [
     {
       "name": "ESPN College Football API",

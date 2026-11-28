@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "builtAt": "2026-11-22T18:52:55.658Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-22",
+  "builtAt": "2026-11-28T22:26:11.082Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-28",
   "entryCount": 731,
   "entries": [
     {
@@ -3315,19 +3315,19 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Clean, Old-Fashioned Hate Set for 3:30 p.m. — Jackets, Bulldogs to square off on ABC\n• Chaos takes over the Big Ten: UCLA, Indiana and Ohio State all lose in Week 12 — UCLA, Indiana and Ohio State all lost to unranked teams in a year where parity is the ever-present theme.\n• Gio Lopez rushes for two scores and throws two more as Wake Forest beats Georgia Tech 50-29\n• Miscues Too Much to Overcome in Loss to No. 10 Wake Forest — Despite 289 rushing yards, turnovers and explosive plays doom Jackets in defeat\n• PHOTOS: Football vs. No. 10 Wake Forest — Danny Karnik photos\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77\n• PHOTOS: 120th Edition of Clean, Old-Fashioned Hate — Danny Karnik, Glenn Ingram and Michael Nance photos\n• Football Gameday Live — Follow along during the game with links to live audio, stats, and more\n• Thomas leads Alcorn State against Georgia Tech after 24-point performance\n• Grant, Wooten scored 20 each and No. 15 TCU women rally in 4th quarter to beat Georgia Tech 75-66\nOpen Home for the full news list.",
       "links": [
         {
-          "label": "Clean, Old-Fashioned Hate Set for 3:30 p.m.",
-          "href": "https://ramblinwreck.com/news/2026/11/22/clean-old-fashioned-hate-set-for-330-pm"
+          "label": "Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77",
+          "href": "http://www.espn.com/ncb/recap?gameId=401920310"
         },
         {
-          "label": "Chaos takes over the Big Ten: UCLA, Indiana and Ohio State all lose in Week 12",
-          "href": "https://www.espn.com/college-football/story/_/page/gamedayfinal112126/week-12-top-games-highlights-takeaways"
+          "label": "PHOTOS: 120th Edition of Clean, Old-Fashioned Hate",
+          "href": "https://ramblinwreck.com/news/2026/11/28/photos-fb-cofh-26"
         },
         {
-          "label": "Gio Lopez rushes for two scores and throws two more as Wake Forest beats Georgia Tech 50-29",
-          "href": "http://www.espn.com/ncf/recap?gameId=401858310"
+          "label": "Football Gameday Live",
+          "href": "https://ramblinwreck.com/news/2026/11/28/football-gameday-live"
         }
       ],
       "followUps": [
