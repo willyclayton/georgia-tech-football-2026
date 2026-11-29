@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "builtAt": "2026-11-28T22:26:11.082Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-28",
-  "entryCount": 731,
+  "builtAt": "2026-11-29T19:45:06.835Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-29",
+  "entryCount": 732,
   "entries": [
     {
       "id": "faq-clean-old-fashioned",
@@ -3141,7 +3141,7 @@
         "4-2-5",
         "Brent Key"
       ],
-      "answer": "Georgia Tech Yellow Jackets — ACC, 2026 season (record 3-8).\nHead coach: Brent Key. Offense: Spread Pro Style. Defense: 4-2-5.\nHome: Bobby Dodd Stadium at Hyundai Field, Atlanta, GA.\nLast season (2025): 9-4 (6-2 ACC), final AP #24. Ranked as high as No. 7 in 2025",
+      "answer": "Georgia Tech Yellow Jackets — ACC, 2026 season (record 3-9).\nHead coach: Brent Key. Offense: Spread Pro Style. Defense: 4-2-5.\nHome: Bobby Dodd Stadium at Hyundai Field, Atlanta, GA.\nLast season (2025): 9-4 (6-2 ACC), final AP #24. Ranked as high as No. 7 in 2025",
       "links": [
         {
           "label": "Open roster",
@@ -3279,7 +3279,7 @@
         "rank",
         "how are we doing"
       ],
-      "answer": "2026 record so far: 3-8.\nIn the 2026 ACC snapshot, Georgia Tech is listed 3-8 overall (2-6 conference) — #17 in the table.\nLast season final AP: #24. Ranked as high as No. 7 in 2025\nOpen Standings and flip 2025 if you want last year's ACC finish.\nOpen the Standings tab for the ACC table and AP / Coaches polls.",
+      "answer": "2026 record so far: 3-9.\nIn the 2026 ACC snapshot, Georgia Tech is listed 3-9 overall (2-6 conference) — #17 in the table.\nLast season final AP: #24. Ranked as high as No. 7 in 2025\nOpen Standings and flip 2025 if you want last year's ACC finish.\nOpen the Standings tab for the ACC table and AP / Coaches polls.",
       "links": [
         {
           "label": "Open standings",
@@ -3315,19 +3315,19 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77\n• PHOTOS: 120th Edition of Clean, Old-Fashioned Hate — Danny Karnik, Glenn Ingram and Michael Nance photos\n• Football Gameday Live — Follow along during the game with links to live audio, stats, and more\n• Thomas leads Alcorn State against Georgia Tech after 24-point performance\n• Grant, Wooten scored 20 each and No. 15 TCU women rally in 4th quarter to beat Georgia Tech 75-66\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry\n• Tech Falls to UGA — Georgia Tech closes disappointing season with loss in 120th edition of Clean, Old-Fashioned Hate\n• Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77\n• PHOTOS: 120th Edition of Clean, Old-Fashioned Hate — Danny Karnik and Michael Nance photos\n• Thomas leads Alcorn State against Georgia Tech after 24-point performance\nOpen Home for the full news list.",
       "links": [
+        {
+          "label": "Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry",
+          "href": "http://www.espn.com/ncf/recap?gameId=401856760"
+        },
+        {
+          "label": "Tech Falls to UGA",
+          "href": "https://ramblinwreck.com/news/2026/11/28/fb-recap-cofh-26"
+        },
         {
           "label": "Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77",
           "href": "http://www.espn.com/ncb/recap?gameId=401920310"
-        },
-        {
-          "label": "PHOTOS: 120th Edition of Clean, Old-Fashioned Hate",
-          "href": "https://ramblinwreck.com/news/2026/11/28/photos-fb-cofh-26"
-        },
-        {
-          "label": "Football Gameday Live",
-          "href": "https://ramblinwreck.com/news/2026/11/28/football-gameday-live"
         }
       ],
       "followUps": [
@@ -3351,7 +3351,7 @@
         "Upcoming game",
         "What's our next game?",
         "Next game?",
-        "When do we play Georgia?",
+        "When do we play Colorado?",
         "What channel is the next game?",
         "What time is kickoff?"
       ],
@@ -3360,21 +3360,21 @@
         "upcoming",
         "when do we play",
         "kickoff",
-        "Georgia",
-        "UGA"
+        "Colorado",
+        "COLO"
       ],
-      "answer": "Next up: @ Georgia on Sat, Nov 28 at 3:30 PM (ABC).\nSanford Stadium · Athens, GA\nClean, Old-Fashioned Hate",
+      "answer": "Next up: vs Colorado on Thu, Sep 3 at 8 PM (ESPN).\nBobby Dodd Stadium · Atlanta, GA\nBuffaloes first visit to The Flats",
       "links": [
         {
-          "label": "Georgia slate",
-          "href": "/opponent/61"
+          "label": "Colorado slate",
+          "href": "/opponent/38"
         }
       ],
       "followUps": [
         "Show the full schedule",
         "Where do we stand in the ACC?"
       ],
-      "searchText": "when is the next game? who do we play next? when do we play? upcoming game what's our next game? next game? when do we play georgia? what channel is the next game? what time is kickoff? next game upcoming when do we play kickoff georgia uga"
+      "searchText": "when is the next game? who do we play next? when do we play? upcoming game what's our next game? next game? when do we play colorado? what channel is the next game? what time is kickoff? next game upcoming when do we play kickoff colorado colo"
     },
     {
       "id": "schedule-game-1",
@@ -7783,7 +7783,7 @@
         "eligibility",
         "years left"
       ],
-      "answer": "Eligibility for GT QBs:\n• #9 Grady Adamson — Sophomore, 3 years left\n• #12 Cole Bergeron — Freshman, 4 years left\n• #14 Graham Knowles — Junior, 3 years left\n• #15 Alberto Mendoza — Junior, 2 years left\n• #18 Ben Guthrie — Senior, 1 year left",
+      "answer": "Eligibility for GT QBs:\n• #9 Grady Adamson — Sophomore, 3 years left\n• #12 Cole Bergeron — Freshman, 4 years left\n• #14 Graham Knowles — Junior, 3 years left\n• #15 Alberto Mendoza — Junior, 2 years left\n• #18 Ben Guthrie — Senior, 3 years left",
       "links": [
         {
           "label": "#9 Grady Adamson",
@@ -8779,7 +8779,7 @@
         "one year left",
         "years left"
       ],
-      "answer": "Players listed with 1 year left (21):\n• #11 Chad Alexander (RB, Senior)\n• #56 Jacob Benjamin (OL, Senior)\n• #72 Malachi Carney (OL, Senior)\n• #17 Chris Corbo (TE, Senior)\n• #18 Ben Guthrie (QB, Senior)\n• #8 Gavin Harris (TE, Senior)\n• #22 Justice Haynes (RB, Senior)\n• #0 Malachi Hosley (RB, Senior)\n• #66 Will Reed (OL, Senior)\n• #71 Markell Samuel (OL, Senior)\n• #3 Rahkeem Smith (WR, Senior)\n• #14 Jonas Duclona (CB, Senior)\n• #44 Kyle Efford (LB, Senior)\n• #88 A.J. Hoffler (DE, Senior)\n• #0 Melvin Jordan IV (LB, Senior)\n• #2 E.J. Lightsey (LB, Senior)\n• #41 Taje McCoy (DE, Senior)\n• #13 Savion Riley (S, Senior)\n• #95 Tawfiq Thomas (DT, Senior)\n• #47 Alex Bacchetta (P, Senior)",
+      "answer": "Players listed with 1 year left (20):\n• #11 Chad Alexander (RB, Senior)\n• #56 Jacob Benjamin (OL, Senior)\n• #72 Malachi Carney (OL, Senior)\n• #17 Chris Corbo (TE, Senior)\n• #8 Gavin Harris (TE, Senior)\n• #22 Justice Haynes (RB, Senior)\n• #0 Malachi Hosley (RB, Senior)\n• #66 Will Reed (OL, Senior)\n• #71 Markell Samuel (OL, Senior)\n• #3 Rahkeem Smith (WR, Senior)\n• #14 Jonas Duclona (CB, Senior)\n• #44 Kyle Efford (LB, Senior)\n• #88 A.J. Hoffler (DE, Senior)\n• #0 Melvin Jordan IV (LB, Senior)\n• #2 E.J. Lightsey (LB, Senior)\n• #41 Taje McCoy (DE, Senior)\n• #13 Savion Riley (S, Senior)\n• #95 Tawfiq Thomas (DT, Senior)\n• #47 Alex Bacchetta (P, Senior)\n• #33 Aidan Birr (PK, Senior)",
       "links": [
         {
           "label": "#11 Chad Alexander",
@@ -8798,12 +8798,12 @@
           "href": "/player/5085509"
         },
         {
-          "label": "#18 Ben Guthrie",
-          "href": "/player/5159873"
-        },
-        {
           "label": "#8 Gavin Harris",
           "href": "/player/5154262"
+        },
+        {
+          "label": "#22 Justice Haynes",
+          "href": "/player/4870760"
         }
       ],
       "followUps": [
@@ -10470,7 +10470,7 @@
         "number 18",
         "jersey 18"
       ],
-      "answer": "2 players wear #18:\n\n• #18 Ben Guthrie (QB, SR) — 1 year left\n• #18 Kealan Jones (S, FR) — 3 years left",
+      "answer": "2 players wear #18:\n\n• #18 Ben Guthrie (QB, SR) — 3 years left\n• #18 Kealan Jones (S, FR) — 3 years left",
       "links": [
         {
           "label": "#18 Ben Guthrie",
@@ -10511,7 +10511,7 @@
         "offense",
         "QB"
       ],
-      "answer": "#18 Ben Guthrie — Quarterback, Senior.\n5' 10\", 180 lbs · from Alpharetta, GA.\nEligibility: 1 year left · no college seasons with stats yet.\nPrevious teams: no prior college teams listed.",
+      "answer": "#18 Ben Guthrie — Quarterback, Senior.\n5' 10\", 180 lbs · from Alpharetta, GA.\nEligibility: 3 years left · 1 season played (2026).\nPrevious teams: no prior college teams listed.",
       "links": [
         {
           "label": "#18 Ben Guthrie",
@@ -17223,7 +17223,7 @@
         "QB",
         "Alpharetta, GA"
       ],
-      "answer": "#18 Ben Guthrie — Quarterback, Senior.\n5' 10\", 180 lbs · from Alpharetta, GA.\nEligibility: 1 year left · no college seasons with stats yet.\nPrevious teams: no prior college teams listed.",
+      "answer": "#18 Ben Guthrie — Quarterback, Senior.\n5' 10\", 180 lbs · from Alpharetta, GA.\nEligibility: 3 years left · 1 season played (2026).\nPrevious teams: no prior college teams listed.",
       "links": [
         {
           "label": "#18 Ben Guthrie",
@@ -17323,7 +17323,7 @@
         "Senior",
         "SR"
       ],
-      "answer": "#18 Ben Guthrie — Quarterback, Senior.\n5' 10\", 180 lbs · from Alpharetta, GA.\nEligibility: 1 year left · no college seasons with stats yet.\nPrevious teams: no prior college teams listed.",
+      "answer": "#18 Ben Guthrie — Quarterback, Senior.\n5' 10\", 180 lbs · from Alpharetta, GA.\nEligibility: 3 years left · 1 season played (2026).\nPrevious teams: no prior college teams listed.",
       "links": [
         {
           "label": "#18 Ben Guthrie",
@@ -17335,6 +17335,49 @@
         "When is the next game?"
       ],
       "searchText": "how much eligibility does ben guthrie have? how much eligibility does guthrie have? how much elig left #18 how many years does #18 have left? guthrie eligibility guthrie years left is guthrie a senior? what class is ben guthrie? years left for ben guthrie ben guthrie #18 guthrie senior sr"
+    },
+    {
+      "id": "player-5159873-stats",
+      "category": "player",
+      "scope": "player",
+      "intent": "stats",
+      "playerIds": [
+        "5159873"
+      ],
+      "jersey": 18,
+      "names": [
+        "Ben Guthrie",
+        "Ben",
+        "Guthrie"
+      ],
+      "questions": [
+        "What are Ben Guthrie career stats?",
+        "Ben Guthrie stats",
+        "Guthrie career numbers",
+        "How many yards does Guthrie have?",
+        "Ben Guthrie touchdowns"
+      ],
+      "keywords": [
+        "Ben Guthrie",
+        "#18",
+        "Guthrie",
+        "stats",
+        "career",
+        "yards",
+        "touchdowns"
+      ],
+      "answer": "#18 Ben Guthrie career (college totals in app): CMP 0 · ATT 0 · CMP% 0.0 · YDS 0.",
+      "links": [
+        {
+          "label": "#18 Ben Guthrie",
+          "href": "/player/5159873"
+        }
+      ],
+      "followUps": [
+        "Where did Guthrie transfer from?",
+        "How much eligibility does Guthrie have?"
+      ],
+      "searchText": "what are ben guthrie career stats? ben guthrie stats guthrie career numbers how many yards does guthrie have? ben guthrie touchdowns ben guthrie #18 guthrie stats career yards touchdowns"
     },
     {
       "id": "player-5154262",
