@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "builtAt": "2026-11-29T19:45:06.835Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-29",
+  "builtAt": "2026-12-05T22:39:30.165Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-05",
   "entryCount": 732,
   "entries": [
     {
@@ -3315,19 +3315,19 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry\n• Tech Falls to UGA — Georgia Tech closes disappointing season with loss in 120th edition of Clean, Old-Fashioned Hate\n• Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77\n• PHOTOS: 120th Edition of Clean, Old-Fashioned Hate — Danny Karnik and Michael Nance photos\n• Thomas leads Alcorn State against Georgia Tech after 24-point performance\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Ranking the 35 best conference championship games ever — With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played.\n• Georgia Tech takes on Murray State\n• Georgia Tech Completes Highly Regarded Incoming Freshman Class — Yellow Jackets' Class of 2027 is unanimously ranked in the top five in ACC, top 30 nationally\n• PHOTOS: Bobby Dodd Stadium Renovation Progress — Construction is underway for renovation of Bobby Dodd Stadium at Hyundai Field\n• Three Yellow Jackets Earn All-ACC Recognition — Smith, Haynes and Thomas receive postseason honors\nOpen Home for the full news list.",
       "links": [
         {
-          "label": "Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry",
-          "href": "http://www.espn.com/ncf/recap?gameId=401856760"
+          "label": "Ranking the 35 best conference championship games ever",
+          "href": "https://www.espn.com/college-football/story/_/id/50665071/35-best-conference-championship-games"
         },
         {
-          "label": "Tech Falls to UGA",
-          "href": "https://ramblinwreck.com/news/2026/11/28/fb-recap-cofh-26"
+          "label": "Georgia Tech takes on Murray State",
+          "href": "http://www.espn.com/ncb/preview?gameId=401920311"
         },
         {
-          "label": "Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77",
-          "href": "http://www.espn.com/ncb/recap?gameId=401920310"
+          "label": "Georgia Tech Completes Highly Regarded Incoming Freshman Class",
+          "href": "https://ramblinwreck.com/news/2026/12/04/gt-fb-signing-day-central-2026"
         }
       ],
       "followUps": [

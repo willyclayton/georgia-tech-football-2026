@@ -18021,7 +18021,7 @@
           "score": null,
           "result": null,
           "venue": "Mercedes-Benz Stadium",
-          "status": "upcoming"
+          "status": "live"
         }
       ]
     },
@@ -18567,7 +18567,7 @@
       "name": "Wake Forest",
       "abbr": "WAKE",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-      "record": "11-1",
+      "record": "12-1",
       "conference": "ACC",
       "season": 2026,
       "games": [
@@ -18748,10 +18748,10 @@
           "opponentAbbr": "MIA",
           "opponentId": "2390",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "score": null,
-          "result": null,
+          "score": "34-31",
+          "result": "W",
           "venue": "Bank of America Stadium",
-          "status": "upcoming"
+          "status": "final"
         }
       ]
     },
@@ -19478,10 +19478,10 @@
           "opponentAbbr": "UND",
           "opponentId": "155",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
-          "score": null,
-          "result": null,
+          "score": "55-14",
+          "result": "W",
           "venue": "Five Star Stadium",
-          "status": "upcoming"
+          "status": "final"
         }
       ]
     },
@@ -19673,22 +19673,22 @@
       "label": "2026 ACC",
       "entries": [
         {
-          "id": "2390",
-          "name": "Miami Hurricanes",
-          "shortName": "Miami",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "overall": "11-1",
-          "conference": "9-0"
-        },
-        {
           "id": "154",
           "name": "Wake Forest Demon Deacons",
           "shortName": "Wake Forest",
           "abbr": "WAKE",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-          "overall": "11-1",
+          "overall": "12-1",
           "conference": "8-1"
+        },
+        {
+          "id": "2390",
+          "name": "Miami Hurricanes",
+          "shortName": "Miami",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+          "overall": "11-2",
+          "conference": "9-0"
         },
         {
           "id": "97",
@@ -19709,20 +19709,20 @@
           "conference": "5-3"
         },
         {
-          "id": "24",
-          "name": "Stanford Cardinal",
-          "shortName": "Stanford",
-          "abbr": "STAN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-          "overall": "7-5",
-          "conference": "5-4"
-        },
-        {
           "id": "2567",
           "name": "SMU Mustangs",
           "shortName": "SMU",
           "abbr": "SMU",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+          "overall": "7-5",
+          "conference": "5-4"
+        },
+        {
+          "id": "24",
+          "name": "Stanford Cardinal",
+          "shortName": "Stanford",
+          "abbr": "STAN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
           "overall": "7-5",
           "conference": "5-4"
         },
@@ -21300,107 +21300,107 @@
   ],
   "news": [
     {
-      "id": "www-espn-com-ncf-recap-gameid-401856760",
-      "headline": "Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry",
-      "description": "",
-      "url": "http://www.espn.com/ncf/recap?gameId=401856760",
+      "id": "www-espn-com-college-football-story-id-50665071-35-best-conference-championship-",
+      "headline": "Ranking the 35 best conference championship games ever",
+      "description": "With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played.",
+      "url": "https://www.espn.com/college-football/story/_/id/50665071/35-best-conference-championship-games",
       "source": "ESPN",
-      "published": "2026-11-29T01:30:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401856760.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-12-05T16:34:18.000Z",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754541_608x342_16-9.jpg",
       "tag": "ESPN"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-28-fb-recap-cofh-26",
-      "headline": "Tech Falls to UGA",
-      "description": "Georgia Tech closes disappointing season with loss in 120th edition of Clean, Old-Fashioned Hate",
-      "url": "https://ramblinwreck.com/news/2026/11/28/fb-recap-cofh-26",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-29T01:15:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/bVUbi1rHiMRhvuYIaFri6Tk-DYLTA0SDdqjXC5K-o9E/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI4L09BQ2gwSjNwUDV0UGdSbTcxSVJjYUpKZ2FXNm10NUZEUUJLaHppOE0uanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-ncb-recap-gameid-401920310",
-      "headline": "Kam Craft scores 21 on 7 3-pointers and Georgia Tech beat Alcorn State 97-77",
+      "id": "www-espn-com-ncb-preview-gameid-401920311",
+      "headline": "Georgia Tech takes on Murray State",
       "description": "",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920310",
+      "url": "http://www.espn.com/ncb/preview?gameId=401920311",
       "source": "ESPN",
-      "published": "2026-11-28T21:26:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920310.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-12-05T09:43:44.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920311.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-28-photos-fb-cofh-26",
-      "headline": "PHOTOS: 120th Edition of Clean, Old-Fashioned Hate",
-      "description": "Danny Karnik and Michael Nance photos",
-      "url": "https://ramblinwreck.com/news/2026/11/28/photos-fb-cofh-26",
+      "id": "ramblinwreck-com-news-2026-12-04-gt-fb-signing-day-central-2026",
+      "headline": "Georgia Tech Completes Highly Regarded Incoming Freshman Class",
+      "description": "Yellow Jackets' Class of 2027 is unanimously ranked in the top five in ACC, top 30 nationally",
+      "url": "https://ramblinwreck.com/news/2026/12/04/gt-fb-signing-day-central-2026",
       "source": "Georgia Tech Athletics",
-      "published": "2026-11-28T20:30:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/osMp0TQj68XmAz06NMpMA-7IT_-nm2JNFu2LEIqouDU/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI4L0JKNktSTHlKaVNYa09STmJGWlpCV2xsSHZoQ01UZVZ4S3UyUEZweUkuanBn.jpg",
+      "published": "2026-12-04T20:00:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/WA252ftSk4nst8yLGoRh-C7puFES-lSs4_jzaFF6U6U/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzAxL0hjZ0FhMjJOcjJWM1c1NFhKOFdMc1VqMEpId3ZLMnh2b0N2elYzaE4ucG5n.png",
       "tag": "Program"
     },
     {
-      "id": "www-espn-com-ncb-preview-gameid-401920310",
-      "headline": "Thomas leads Alcorn State against Georgia Tech after 24-point performance",
+      "id": "ramblinwreck-com-news-2026-12-04-photos-bds-renovation-progress-120426",
+      "headline": "PHOTOS: Bobby Dodd Stadium Renovation Progress",
+      "description": "Construction is underway for renovation of Bobby Dodd Stadium at Hyundai Field",
+      "url": "https://ramblinwreck.com/news/2026/12/04/photos-bds-renovation-progress-120426",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-04T18:55:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/7bXj-yvb3Rm6EYdtFexN_u-Y2O1KmhXDacSSIXIti18/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA0L3dsT1NGcUZBdlZFRDBRblJ1T25sUmc3TkdTbnh1OXZFUExjY2xXM2guanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-04-fb-all-acc-2026",
+      "headline": "Three Yellow Jackets Earn All-ACC Recognition",
+      "description": "Smith, Haynes and Thomas receive postseason honors",
+      "url": "https://ramblinwreck.com/news/2026/12/04/fb-all-acc-2026",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-04T17:00:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/ZRGLlanw_BHb2TJCf3dB6tZsVQnuS6eBdQeEcWXKMG8/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA0L1hFZjZlRG5VY20yVXM1UE91ZFE0cnloNmk4cFlTWVRLZzhJWGxtczguanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "www-espn-com-ncb-recap-gameid-401906795",
+      "headline": "King Grace scores career-best 28 points and Mississippi State tops Georgia Tech 90-80",
       "description": "",
-      "url": "http://www.espn.com/ncb/preview?gameId=401920310",
+      "url": "http://www.espn.com/ncb/recap?gameId=401906795",
       "source": "ESPN",
-      "published": "2026-11-28T09:45:42.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920310.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-12-03T04:43:32.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906795.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
     },
     {
-      "id": "www-espn-com-ncw-recap-gameid-401913719",
-      "headline": "Grant, Wooten scored 20 each and No. 15 TCU women rally in 4th quarter to beat Georgia Tech 75-66",
+      "id": "www-espn-com-ncb-preview-gameid-401906795",
+      "headline": "Craft leads Georgia Tech against Mississippi State after 21-point performance",
       "description": "",
-      "url": "http://www.espn.com/ncw/recap?gameId=401913719",
+      "url": "http://www.espn.com/ncb/preview?gameId=401906795",
       "source": "ESPN",
-      "published": "2026-11-27T21:32:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/womens-college-basketball/events/401913719.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-12-02T09:45:37.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906795.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
     },
     {
-      "id": "ramblinwreck-com-news-2026-11-27-the-last-word-before-gm-1226",
-      "headline": "The Last Word Before Clean, Old-Fashioned Hate",
-      "description": "The 120th Edition of Clean, Ole-Fashioned Hate kicks off Saturday at 3:30 on ABC",
-      "url": "https://ramblinwreck.com/news/2026/11/27/the-last-word-before-gm-1226",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-27T19:00:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/cPoCgdeFMc7GolMpoVLFtAPmsozg-uUlb6LzF9eGRF8/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI3L0pFa2ppblBwMU9DUGNzVlhXU05INkJUS25JTWc5SUFEVXhrcmxVR3YuanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-11-26-georgia-tech-football-reveals-cofh-uniforms",
-      "headline": "Georgia Tech Football Reveals COFH Uniforms",
-      "description": "The Yellow Jackets wear Gold, White, Gold for Clean, Old-Fashioned Hate.",
-      "url": "https://ramblinwreck.com/news/2026/11/26/georgia-tech-football-reveals-cofh-uniforms",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-26T22:00:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/HkQvyFC_KVSksXK0eINcxWu35LntLYgMLRi9bSD-gg0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI2L0g1dHhpelFmb0JyakpSdElkdTZwYmU2emRNbjl4UEtiZkppSDhCREsuanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-11-26-inside-the-chart-the-road-home",
-      "headline": "Inside The Chart: The Road Home",
-      "description": "Justice Haynes has found the two things that have fulfilled him the most his senior season: health and home",
-      "url": "https://ramblinwreck.com/news/2026/11/26/inside-the-chart-the-road-home",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-26T17:15:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/6lJ7M4TUV-nDrWuQy7P7sW3O0TZTGuCZ3HF-cLJVlNY/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI2L2ZpekpmbmpJMDZyckhqenRHSFE0ZjA0MnZ2aVRNV0pKN2VUSkdWakQuanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-ncf-preview-gameid-401856760",
-      "headline": "No. 1 Georgia is looking to extend 8-game winning streak against Georgia Tech in state rivalry",
+      "id": "www-espn-com-womens-college-basketball-story-id-50643910-ex-georgia-tech-coach-t",
+      "headline": "Fired Georgia Tech hoops coach takes Title IX employment case to Supreme Court",
       "description": "",
-      "url": "http://www.espn.com/ncf/preview?gameId=401856760",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50643910/ex-georgia-tech-coach-takes-title-ix-case-supreme-court",
       "source": "ESPN",
-      "published": "2026-11-25T14:19:42.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401856760.png?templateId=espn.applewatch.awayhome.1",
+      "published": "2026-11-30T12:52:33.000Z",
+      "image": "https://a.espncdn.com/photo/2019/0227/r507451_1296x729_16-9.jpg",
       "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-college-football-story-id-50637929-georgia-tech-fires-offensive-coo",
+      "headline": "Georgia Tech fires offensive coordinator George Godsey",
+      "description": "",
+      "url": "https://www.espn.com/college-football/story/_/id/50637929/georgia-tech-fires-offensive-coordinator-george-godsey",
+      "source": "ESPN",
+      "published": "2026-11-29T22:26:52.000Z",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1753256_600x400_3-2.jpg",
+      "tag": "ESPN"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-11-29-oc-change-2026",
+      "headline": "Georgia Tech Makes Change at Offensive Coordinator",
+      "description": "National search for new OC is underway",
+      "url": "https://ramblinwreck.com/news/2026/11/29/oc-change-2026",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-11-29T21:19:21.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/AH5t8lWM5KAAcwJHqevpNwq80yTCjWJm8Aiexi75JIE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI5L0xNVFFuakJEbGZOeWE5bjMzbGQ4R3RGRnBTWE5KbDhpU3hPR2lYU04uanBn.jpg",
+      "tag": "Program"
     }
   ],
-  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-11-29",
+  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-05",
   "sources": [
     {
       "name": "ESPN College Football API",
