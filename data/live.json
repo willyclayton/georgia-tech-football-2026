@@ -19492,10 +19492,10 @@
           "opponentAbbr": "MTST",
           "opponentId": "147",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
-          "score": null,
-          "result": null,
+          "score": "3-45",
+          "result": "L",
           "venue": "Bobcat Stadium (MT)",
-          "status": "upcoming"
+          "status": "final"
         }
       ]
     },
@@ -21314,13 +21314,83 @@
   ],
   "news": [
     {
-      "id": "www-espn-com-college-football-story-id-50696853-2026-champ-week-college-football",
-      "headline": "2026-27 College Football Playoff, bowl projections following championship week",
-      "description": "Our bowl gurus take a look at the postseason picture following conference title games.",
-      "url": "https://www.espn.com/college-football/story/_/id/50696853/2026-champ-week-college-football-playoff-bowl-projections",
+      "id": "www-espn-com-ncb-recap-gameid-401920313",
+      "headline": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
+      "description": "",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920313",
       "source": "ESPN",
-      "published": "2026-12-06T15:54:01.000Z",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756185_608x342_16-9.jpg",
+      "published": "2026-12-12T20:02:33.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-ncb-preview-gameid-401920313",
+      "headline": "No. 9 Florida Gators and the Georgia Tech Yellow Jackets meet in Orlando, Florida",
+      "description": "",
+      "url": "http://www.espn.com/ncb/preview?gameId=401920313",
+      "source": "ESPN",
+      "published": "2026-12-12T09:45:33.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-10-graduation-fall-2026",
+      "headline": "Twenty-Two Student-Athletes Set to Graduate from Georgia Tech",
+      "description": "Fall commencement to be held Dec. 18-19 at McCamish Pavilion",
+      "url": "https://ramblinwreck.com/news/2026/12/10/graduation-fall-2026",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-10T14:59:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/nmfR2OWedbgiYuAZ3-Hd7vpwqdrZ_FO_KdSmnJ4mXvE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA5L3V1c0tiZnI1bXR6Vkt6d3Bta1ZzZld2Z2Fjcld6M0FMN0dTbk9yakEuanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "www-espn-com-ncb-recap-gameid-401920312",
+      "headline": "Kurucs puts up 13 as Georgia Tech defeats Citadel 71-62",
+      "description": "",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920312",
+      "source": "ESPN",
+      "published": "2026-12-10T02:52:35.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920312.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-ncb-preview-gameid-401920312",
+      "headline": "Citadel visits Georgia Tech after Garland's 24-point game",
+      "description": "",
+      "url": "http://www.espn.com/ncb/preview?gameId=401920312",
+      "source": "ESPN",
+      "published": "2026-12-09T09:23:53.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920312.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-college-football-story-id-50722931-georgia-tech-names-ecu-hankins-n",
+      "headline": "Georgia Tech names ECU's Hankins new defensive coordinator",
+      "description": "",
+      "url": "https://www.espn.com/college-football/story/_/id/50722931/georgia-tech-names-ecu-hankins-new-defensive-coordinator",
+      "source": "ESPN",
+      "published": "2026-12-08T17:14:46.000Z",
+      "image": "https://a.espncdn.com/photo/2023/0104/r1113563_600x400_3-2.jpg",
+      "tag": "ESPN"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-08-georgia-tech-names-hankins-defensive-coordinato",
+      "headline": "Georgia Tech Names Hankins Defensive Coordinator",
+      "description": "Veteran DC, Broyles Award nominee engineered a top-30 defense at East Carolina in 2026",
+      "url": "https://ramblinwreck.com/news/2026/12/08/georgia-tech-names-hankins-defensive-coordinator",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-08T16:30:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/fay29MH-GgWaj2XXf-8DNcBQQmaq2lC6Zg7j2i_Izm0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA4L0xuQlF4ZGRvR3RuOUZDejl2VWFpTzExYWF5aFZIT3VkemVrQkhUQUQucG5n.png",
+      "tag": "Program"
+    },
+    {
+      "id": "www-espn-com-ncb-recap-gameid-401920311",
+      "headline": "Dolon scores career-high 34, Murray State beats Georgia Tech 88-77 in Bad Boy Mowers Series",
+      "description": "",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920311",
+      "source": "ESPN",
+      "published": "2026-12-06T23:41:32.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920311.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
     },
     {
@@ -21342,79 +21412,9 @@
       "published": "2026-12-04T20:00:00.000Z",
       "image": "https://ramblinwreck.com/imgproxy/WA252ftSk4nst8yLGoRh-C7puFES-lSs4_jzaFF6U6U/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzAxL0hjZ0FhMjJOcjJWM1c1NFhKOFdMc1VqMEpId3ZLMnh2b0N2elYzaE4ucG5n.png",
       "tag": "Program"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-12-04-photos-bds-renovation-progress-120426",
-      "headline": "PHOTOS: Bobby Dodd Stadium Renovation Progress",
-      "description": "Construction is underway for renovation of Bobby Dodd Stadium at Hyundai Field",
-      "url": "https://ramblinwreck.com/news/2026/12/04/photos-bds-renovation-progress-120426",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-12-04T18:55:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/7bXj-yvb3Rm6EYdtFexN_u-Y2O1KmhXDacSSIXIti18/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA0L3dsT1NGcUZBdlZFRDBRblJ1T25sUmc3TkdTbnh1OXZFUExjY2xXM2guanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-12-04-fb-all-acc-2026",
-      "headline": "Three Yellow Jackets Earn All-ACC Recognition",
-      "description": "Smith, Haynes and Thomas receive postseason honors",
-      "url": "https://ramblinwreck.com/news/2026/12/04/fb-all-acc-2026",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-12-04T17:00:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/ZRGLlanw_BHb2TJCf3dB6tZsVQnuS6eBdQeEcWXKMG8/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA0L1hFZjZlRG5VY20yVXM1UE91ZFE0cnloNmk4cFlTWVRLZzhJWGxtczguanBn.jpg",
-      "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-ncb-recap-gameid-401906795",
-      "headline": "King Grace scores career-best 28 points and Mississippi State tops Georgia Tech 90-80",
-      "description": "",
-      "url": "http://www.espn.com/ncb/recap?gameId=401906795",
-      "source": "ESPN",
-      "published": "2026-12-03T04:43:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906795.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-ncb-preview-gameid-401906795",
-      "headline": "Craft leads Georgia Tech against Mississippi State after 21-point performance",
-      "description": "",
-      "url": "http://www.espn.com/ncb/preview?gameId=401906795",
-      "source": "ESPN",
-      "published": "2026-12-02T09:45:37.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906795.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-womens-college-basketball-story-id-50643910-ex-georgia-tech-coach-t",
-      "headline": "Fired Georgia Tech hoops coach takes Title IX employment case to Supreme Court",
-      "description": "",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50643910/ex-georgia-tech-coach-takes-title-ix-case-supreme-court",
-      "source": "ESPN",
-      "published": "2026-11-30T12:52:33.000Z",
-      "image": "https://a.espncdn.com/photo/2019/0227/r507451_1296x729_16-9.jpg",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-college-football-story-id-50637929-georgia-tech-fires-offensive-coo",
-      "headline": "Georgia Tech fires offensive coordinator George Godsey",
-      "description": "",
-      "url": "https://www.espn.com/college-football/story/_/id/50637929/georgia-tech-fires-offensive-coordinator-george-godsey",
-      "source": "ESPN",
-      "published": "2026-11-29T22:26:52.000Z",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753256_600x400_3-2.jpg",
-      "tag": "ESPN"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-11-29-oc-change-2026",
-      "headline": "Georgia Tech Makes Change at Offensive Coordinator",
-      "description": "National search for new OC is underway",
-      "url": "https://ramblinwreck.com/news/2026/11/29/oc-change-2026",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-11-29T21:19:21.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/AH5t8lWM5KAAcwJHqevpNwq80yTCjWJm8Aiexi75JIE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzI5L0xNVFFuakJEbGZOeWE5bjMzbGQ4R3RGRnBTWE5KbDhpU3hPR2lYU04uanBn.jpg",
-      "tag": "Program"
     }
   ],
-  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-06",
+  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-13",
   "sources": [
     {
       "name": "ESPN College Football API",

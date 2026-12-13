@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "builtAt": "2026-12-06T19:43:23.570Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-06",
+  "builtAt": "2026-12-13T06:19:04.989Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-13",
   "entryCount": 732,
   "entries": [
     {
@@ -3315,19 +3315,19 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• 2026-27 College Football Playoff, bowl projections following championship week — Our bowl gurus take a look at the postseason picture following conference title games.\n• Georgia Tech faces Murray State\n• Georgia Tech Completes Highly Regarded Incoming Freshman Class — Yellow Jackets' Class of 2027 is unanimously ranked in the top five in ACC, top 30 nationally\n• PHOTOS: Bobby Dodd Stadium Renovation Progress — Construction is underway for renovation of Bobby Dodd Stadium at Hyundai Field\n• Three Yellow Jackets Earn All-ACC Recognition — Smith, Haynes and Thomas receive postseason honors\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77\n• No. 9 Florida Gators and the Georgia Tech Yellow Jackets meet in Orlando, Florida\n• Twenty-Two Student-Athletes Set to Graduate from Georgia Tech — Fall commencement to be held Dec. 18-19 at McCamish Pavilion\n• Kurucs puts up 13 as Georgia Tech defeats Citadel 71-62\n• Citadel visits Georgia Tech after Garland's 24-point game\nOpen Home for the full news list.",
       "links": [
         {
-          "label": "2026-27 College Football Playoff, bowl projections following championship week",
-          "href": "https://www.espn.com/college-football/story/_/id/50696853/2026-champ-week-college-football-playoff-bowl-projections"
+          "label": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
+          "href": "http://www.espn.com/ncb/recap?gameId=401920313"
         },
         {
-          "label": "Georgia Tech faces Murray State",
-          "href": "http://www.espn.com/ncb/preview?gameId=401920311"
+          "label": "No. 9 Florida Gators and the Georgia Tech Yellow Jackets meet in Orlando, Florida",
+          "href": "http://www.espn.com/ncb/preview?gameId=401920313"
         },
         {
-          "label": "Georgia Tech Completes Highly Regarded Incoming Freshman Class",
-          "href": "https://ramblinwreck.com/news/2026/12/04/gt-fb-signing-day-central-2026"
+          "label": "Twenty-Two Student-Athletes Set to Graduate from Georgia Tech",
+          "href": "https://ramblinwreck.com/news/2026/12/10/graduation-fall-2026"
         }
       ],
       "followUps": [
