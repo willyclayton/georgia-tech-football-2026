@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "builtAt": "2026-12-14T02:59:39.206Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-14",
+  "builtAt": "2026-12-19T19:39:40.144Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-19",
   "entryCount": 717,
   "entries": [
     {
@@ -3315,19 +3315,19 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77\n• No. 9 Florida Gators and the Georgia Tech Yellow Jackets meet in Orlando, Florida\n• Twenty-Two Student-Athletes Set to Graduate from Georgia Tech — Fall commencement to be held Dec. 18-19 at McCamish Pavilion\n• Kurucs puts up 13 as Georgia Tech defeats Citadel 71-62\n• Citadel visits Georgia Tech after Garland's 24-point game\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Butler takes on Georgia Tech\n• PHOTOS: Bobby Dodd Stadium Renovation Progress — Second crane moves in to begin work on videoboard as construction progresses\n• Georgia Tech Names Tujague Offensive Line Coach — Highly respected veteran coach comes to The Flats after 11 seasons with ACC rivals Virginia and NC State\n• Riggs Named Military Bowl STEM Scholar-Athlete — Georgia Tech center, aerospace engineering major honored for academic and athletic achievement\n• Georgia Tech hires Toledo's Reisert as offensive coordinator\nOpen Home for the full news list.",
       "links": [
         {
-          "label": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
-          "href": "http://www.espn.com/ncb/recap?gameId=401920313"
+          "label": "Butler takes on Georgia Tech",
+          "href": "http://www.espn.com/ncb/preview?gameId=401902286"
         },
         {
-          "label": "No. 9 Florida Gators and the Georgia Tech Yellow Jackets meet in Orlando, Florida",
-          "href": "http://www.espn.com/ncb/preview?gameId=401920313"
+          "label": "PHOTOS: Bobby Dodd Stadium Renovation Progress",
+          "href": "https://ramblinwreck.com/news/2026/12/18/photos-bds-renovation-progress-121826"
         },
         {
-          "label": "Twenty-Two Student-Athletes Set to Graduate from Georgia Tech",
-          "href": "https://ramblinwreck.com/news/2026/12/10/graduation-fall-2026"
+          "label": "Georgia Tech Names Tujague Offensive Line Coach",
+          "href": "https://ramblinwreck.com/news/2026/12/17/georgia-tech-names-tujague-offensive-line-coach"
         }
       ],
       "followUps": [

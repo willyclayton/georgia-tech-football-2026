@@ -18844,6 +18844,76 @@
   ],
   "news": [
     {
+      "id": "www-espn-com-ncb-preview-gameid-401902286",
+      "headline": "Butler takes on Georgia Tech",
+      "description": "",
+      "url": "http://www.espn.com/ncb/preview?gameId=401902286",
+      "source": "ESPN",
+      "published": "2026-12-19T09:46:58.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401902286.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-18-photos-bds-renovation-progress-121826",
+      "headline": "PHOTOS: Bobby Dodd Stadium Renovation Progress",
+      "description": "Second crane moves in to begin work on videoboard as construction progresses",
+      "url": "https://ramblinwreck.com/news/2026/12/18/photos-bds-renovation-progress-121826",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-18T21:30:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/KZ1y3Jnbctg_MMrQ22U1ftA4MZe6nauTBTnYd8Vnntc/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzE4LzNSdVhNRFdJSlBkQWgwend1dXAyUUcxeENNdVZIVjlGbmkwdVJWRHguanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-17-georgia-tech-names-tujague-offensive-line-coach",
+      "headline": "Georgia Tech Names Tujague Offensive Line Coach",
+      "description": "Highly respected veteran coach comes to The Flats after 11 seasons with ACC rivals Virginia and NC State",
+      "url": "https://ramblinwreck.com/news/2026/12/17/georgia-tech-names-tujague-offensive-line-coach",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-17T21:59:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/4vnAwlhinF-cVZmrxhR3kB2WEvWKy-DsAfUDhdwNpXE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzE3LzFKYXdmUlRHcEtJc2pMMkJXZXB6M1h4bEE2STMyNXY1RmMza0F5dUEuanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-17-riggs-named-military-bowl-stem-scholar-athlete",
+      "headline": "Riggs Named Military Bowl STEM Scholar-Athlete",
+      "description": "Georgia Tech center, aerospace engineering major honored for academic and athletic achievement",
+      "url": "https://ramblinwreck.com/news/2026/12/17/riggs-named-military-bowl-stem-scholar-athlete",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-17T19:35:13.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/7m1RG6PkICy3SxrXNH7XLLqHljN7zIRPVtyvR1LiEe4/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzE3L2NiQ2p1cm83MFNCOG9DNUFGaFZ6YjA5TTd5VzE2SzhHbEpFajU1YWUuanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "www-espn-com-college-football-story-id-50792906-georgia-tech-hires-toledo-cris-r",
+      "headline": "Georgia Tech hires Toledo's Reisert as offensive coordinator",
+      "description": "",
+      "url": "https://www.espn.com/college-football/story/_/id/50792906/georgia-tech-hires-toledo-cris-reisert-new-oc",
+      "source": "ESPN",
+      "published": "2026-12-15T23:26:12.000Z",
+      "image": "https://a.espncdn.com/photo/2023/0104/r1113563_1296x729_16-9.jpg",
+      "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-college-football-story-id-50790454-sources-georgia-tech-qb-mendoza-",
+      "headline": "Georgia Tech QB Alberto Mendoza to pen 'next chapter,' enter transfer portal",
+      "description": "",
+      "url": "https://www.espn.com/college-football/story/_/id/50790454/sources-georgia-tech-qb-mendoza-enter-transfer-portal",
+      "source": "ESPN",
+      "published": "2026-12-15T23:08:40.000Z",
+      "image": "https://a.espncdn.com/photo/2026/0904/r1711161_600x400_3-2.jpg",
+      "tag": "ESPN"
+    },
+    {
+      "id": "ramblinwreck-com-news-2026-12-15-georgia-tech-names-reisert-offensive-coordinato",
+      "headline": "Georgia Tech Names Reisert Offensive Coordinator",
+      "description": "Veteran play-caller has orchestrated highly ranked offenses as an OC and head coach",
+      "url": "https://ramblinwreck.com/news/2026/12/15/georgia-tech-names-reisert-offensive-coordinator",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-15T22:30:00.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/o9rHV8gOqdW6kTMrP1BcbysCnTpvmgig3j1MRxashJI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzE1L3RtWTFLWVFhTUpOT2dNZlFzaFdDTERVbDVIMlJzYzh1UzJmb3NVZWUucG5n.png",
+      "tag": "Program"
+    },
+    {
       "id": "www-espn-com-ncb-recap-gameid-401920313",
       "headline": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
       "description": "",
@@ -18872,79 +18942,9 @@
       "published": "2026-12-10T14:59:00.000Z",
       "image": "https://ramblinwreck.com/imgproxy/nmfR2OWedbgiYuAZ3-Hd7vpwqdrZ_FO_KdSmnJ4mXvE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA5L3V1c0tiZnI1bXR6Vkt6d3Bta1ZzZld2Z2Fjcld6M0FMN0dTbk9yakEuanBn.jpg",
       "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-ncb-recap-gameid-401920312",
-      "headline": "Kurucs puts up 13 as Georgia Tech defeats Citadel 71-62",
-      "description": "",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920312",
-      "source": "ESPN",
-      "published": "2026-12-10T02:52:35.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920312.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-ncb-preview-gameid-401920312",
-      "headline": "Citadel visits Georgia Tech after Garland's 24-point game",
-      "description": "",
-      "url": "http://www.espn.com/ncb/preview?gameId=401920312",
-      "source": "ESPN",
-      "published": "2026-12-09T09:23:53.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920312.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-college-football-story-id-50722931-georgia-tech-names-ecu-hankins-n",
-      "headline": "Georgia Tech names ECU's Hankins new defensive coordinator",
-      "description": "",
-      "url": "https://www.espn.com/college-football/story/_/id/50722931/georgia-tech-names-ecu-hankins-new-defensive-coordinator",
-      "source": "ESPN",
-      "published": "2026-12-08T17:14:46.000Z",
-      "image": "https://a.espncdn.com/photo/2023/0104/r1113563_600x400_3-2.jpg",
-      "tag": "ESPN"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-12-08-georgia-tech-names-hankins-defensive-coordinato",
-      "headline": "Georgia Tech Names Hankins Defensive Coordinator",
-      "description": "Veteran DC, Broyles Award nominee engineered a top-30 defense at East Carolina in 2026",
-      "url": "https://ramblinwreck.com/news/2026/12/08/georgia-tech-names-hankins-defensive-coordinator",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-12-08T16:30:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/fay29MH-GgWaj2XXf-8DNcBQQmaq2lC6Zg7j2i_Izm0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA4L0xuQlF4ZGRvR3RuOUZDejl2VWFpTzExYWF5aFZIT3VkemVrQkhUQUQucG5n.png",
-      "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-ncb-recap-gameid-401920311",
-      "headline": "Dolon scores career-high 34, Murray State beats Georgia Tech 88-77 in Bad Boy Mowers Series",
-      "description": "",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920311",
-      "source": "ESPN",
-      "published": "2026-12-06T23:41:32.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920311.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-ncb-preview-gameid-401920311",
-      "headline": "Georgia Tech faces Murray State",
-      "description": "",
-      "url": "http://www.espn.com/ncb/preview?gameId=401920311",
-      "source": "ESPN",
-      "published": "2026-12-06T09:43:46.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920311.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-12-04-gt-fb-signing-day-central-2026",
-      "headline": "Georgia Tech Completes Highly Regarded Incoming Freshman Class",
-      "description": "Yellow Jackets' Class of 2027 is unanimously ranked in the top five in ACC, top 30 nationally",
-      "url": "https://ramblinwreck.com/news/2026/12/04/gt-fb-signing-day-central-2026",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-12-04T20:00:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/WA252ftSk4nst8yLGoRh-C7puFES-lSs4_jzaFF6U6U/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzAxL0hjZ0FhMjJOcjJWM1c1NFhKOFdMc1VqMEpId3ZLMnh2b0N2elYzaE4ucG5n.png",
-      "tag": "Program"
     }
   ],
-  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-14",
+  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-19",
   "sources": [
     {
       "name": "ESPN College Football API",
