@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "builtAt": "2026-12-19T19:39:40.144Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-19",
+  "builtAt": "2026-12-20T16:35:20.199Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-20",
   "entryCount": 717,
   "entries": [
     {
@@ -3315,8 +3315,12 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Butler takes on Georgia Tech\n• PHOTOS: Bobby Dodd Stadium Renovation Progress — Second crane moves in to begin work on videoboard as construction progresses\n• Georgia Tech Names Tujague Offensive Line Coach — Highly respected veteran coach comes to The Flats after 11 seasons with ACC rivals Virginia and NC State\n• Riggs Named Military Bowl STEM Scholar-Athlete — Georgia Tech center, aerospace engineering major honored for academic and athletic achievement\n• Georgia Tech hires Toledo's Reisert as offensive coordinator\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech\n• Butler takes on Georgia Tech\n• PHOTOS: Bobby Dodd Stadium Renovation Progress — Second crane moves in to begin work on videoboard as construction progresses\n• Georgia Tech Names Tujague Offensive Line Coach — Highly respected veteran coach comes to The Flats after 11 seasons with ACC rivals Virginia and NC State\n• Riggs Named Military Bowl STEM Scholar-Athlete — Georgia Tech center, aerospace engineering major honored for academic and athletic achievement\nOpen Home for the full news list.",
       "links": [
+        {
+          "label": "Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech",
+          "href": "http://www.espn.com/ncb/recap?gameId=401902286"
+        },
         {
           "label": "Butler takes on Georgia Tech",
           "href": "http://www.espn.com/ncb/preview?gameId=401902286"
@@ -3324,10 +3328,6 @@
         {
           "label": "PHOTOS: Bobby Dodd Stadium Renovation Progress",
           "href": "https://ramblinwreck.com/news/2026/12/18/photos-bds-renovation-progress-121826"
-        },
-        {
-          "label": "Georgia Tech Names Tujague Offensive Line Coach",
-          "href": "https://ramblinwreck.com/news/2026/12/17/georgia-tech-names-tujague-offensive-line-coach"
         }
       ],
       "followUps": [

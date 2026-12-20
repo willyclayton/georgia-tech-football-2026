@@ -17231,7 +17231,7 @@
           "shortName": "Miami",
           "abbr": "MIA",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "overall": "11-2",
+          "overall": "12-2",
           "conference": "9-0"
         },
         {
@@ -18844,6 +18844,16 @@
   ],
   "news": [
     {
+      "id": "www-espn-com-ncb-recap-gameid-401902286",
+      "headline": "Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech",
+      "description": "",
+      "url": "http://www.espn.com/ncb/recap?gameId=401902286",
+      "source": "ESPN",
+      "published": "2026-12-19T23:23:32.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401902286.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
       "id": "www-espn-com-ncb-preview-gameid-401902286",
       "headline": "Butler takes on Georgia Tech",
       "description": "",
@@ -18932,19 +18942,9 @@
       "published": "2026-12-12T09:45:33.000Z",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1",
       "tag": "ESPN"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-12-10-graduation-fall-2026",
-      "headline": "Twenty-Two Student-Athletes Set to Graduate from Georgia Tech",
-      "description": "Fall commencement to be held Dec. 18-19 at McCamish Pavilion",
-      "url": "https://ramblinwreck.com/news/2026/12/10/graduation-fall-2026",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-12-10T14:59:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/nmfR2OWedbgiYuAZ3-Hd7vpwqdrZ_FO_KdSmnJ4mXvE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzA5L3V1c0tiZnI1bXR6Vkt6d3Bta1ZzZld2Z2Fjcld6M0FMN0dTbk9yakEuanBn.jpg",
-      "tag": "Program"
     }
   ],
-  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-19",
+  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-20",
   "sources": [
     {
       "name": "ESPN College Football API",
