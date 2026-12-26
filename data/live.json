@@ -17253,20 +17253,20 @@
           "conference": "5-3"
         },
         {
-          "id": "2567",
-          "name": "SMU Mustangs",
-          "shortName": "SMU",
-          "abbr": "SMU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-          "overall": "7-5",
-          "conference": "5-4"
-        },
-        {
           "id": "24",
           "name": "Stanford Cardinal",
           "shortName": "Stanford",
           "abbr": "STAN",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+          "overall": "8-5",
+          "conference": "5-4"
+        },
+        {
+          "id": "2567",
+          "name": "SMU Mustangs",
+          "shortName": "SMU",
+          "abbr": "SMU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
           "overall": "7-5",
           "conference": "5-4"
         },
@@ -18844,6 +18844,36 @@
   ],
   "news": [
     {
+      "id": "ramblinwreck-com-news-2026-12-23-four-yellow-jackets-accept-all-star-game-invite",
+      "headline": "Four Yellow Jackets Accept All-Star Game Invites",
+      "description": "Thomas, Carney, Lightsey and Walker to represent Georgia Tech in postseason showcases",
+      "url": "https://ramblinwreck.com/news/2026/12/23/four-yellow-jackets-accept-all-star-game-invites",
+      "source": "Georgia Tech Athletics",
+      "published": "2026-12-23T16:39:47.000Z",
+      "image": "https://ramblinwreck.com/imgproxy/1scERG6NFBYQWQ5nT-aS-4UUvmFDveMoGz_rgHjIX6A/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzExLzAxL09JWGZ0elN4dHdyVU05eVhNMFBsQW9LNllkdXR1T1ZqdFVPc1gxcm8uanBn.jpg",
+      "tag": "Program"
+    },
+    {
+      "id": "www-espn-com-ncb-recap-gameid-401920314",
+      "headline": "Kam Craft hits 6 3s, scores 20 to help Georgia Tech beat Longwood 84-74",
+      "description": "",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920314",
+      "source": "ESPN",
+      "published": "2026-12-23T02:37:32.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920314.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
+      "id": "www-espn-com-ncb-preview-gameid-401920314",
+      "headline": "Longwood Lancers travel to take on the Georgia Tech Yellow Jackets",
+      "description": "",
+      "url": "http://www.espn.com/ncb/preview?gameId=401920314",
+      "source": "ESPN",
+      "published": "2026-12-22T09:43:55.000Z",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920314.png?templateId=espn.applewatch.awayhome.1",
+      "tag": "ESPN"
+    },
+    {
       "id": "www-espn-com-ncb-recap-gameid-401902286",
       "headline": "Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech",
       "description": "",
@@ -18912,39 +18942,9 @@
       "published": "2026-12-15T23:08:40.000Z",
       "image": "https://a.espncdn.com/photo/2026/0904/r1711161_600x400_3-2.jpg",
       "tag": "ESPN"
-    },
-    {
-      "id": "ramblinwreck-com-news-2026-12-15-georgia-tech-names-reisert-offensive-coordinato",
-      "headline": "Georgia Tech Names Reisert Offensive Coordinator",
-      "description": "Veteran play-caller has orchestrated highly ranked offenses as an OC and head coach",
-      "url": "https://ramblinwreck.com/news/2026/12/15/georgia-tech-names-reisert-offensive-coordinator",
-      "source": "Georgia Tech Athletics",
-      "published": "2026-12-15T22:30:00.000Z",
-      "image": "https://ramblinwreck.com/imgproxy/o9rHV8gOqdW6kTMrP1BcbysCnTpvmgig3j1MRxashJI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzEyLzE1L3RtWTFLWVFhTUpOT2dNZlFzaFdDTERVbDVIMlJzYzh1UzJmb3NVZWUucG5n.png",
-      "tag": "Program"
-    },
-    {
-      "id": "www-espn-com-ncb-recap-gameid-401920313",
-      "headline": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
-      "description": "",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920313",
-      "source": "ESPN",
-      "published": "2026-12-12T20:02:33.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
-    },
-    {
-      "id": "www-espn-com-ncb-preview-gameid-401920313",
-      "headline": "No. 9 Florida Gators and the Georgia Tech Yellow Jackets meet in Orlando, Florida",
-      "description": "",
-      "url": "http://www.espn.com/ncb/preview?gameId=401920313",
-      "source": "ESPN",
-      "published": "2026-12-12T09:45:33.000Z",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1",
-      "tag": "ESPN"
     }
   ],
-  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-20",
+  "dataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-26",
   "sources": [
     {
       "name": "ESPN College Football API",

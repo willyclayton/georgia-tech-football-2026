@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "builtAt": "2026-12-20T16:35:20.199Z",
-  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-20",
+  "builtAt": "2026-12-26T19:59:48.337Z",
+  "sourceDataAsOf": "ESPN 2026 roster, slate, polls & news · synced 2026-12-26",
   "entryCount": 717,
   "entries": [
     {
@@ -3315,19 +3315,19 @@
         "feeling",
         "hype"
       ],
-      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech\n• Butler takes on Georgia Tech\n• PHOTOS: Bobby Dodd Stadium Renovation Progress — Second crane moves in to begin work on videoboard as construction progresses\n• Georgia Tech Names Tujague Offensive Line Coach — Highly respected veteran coach comes to The Flats after 11 seasons with ACC rivals Virginia and NC State\n• Riggs Named Military Bowl STEM Scholar-Athlete — Georgia Tech center, aerospace engineering major honored for academic and athletic achievement\nOpen Home for the full news list.",
+      "answer": "Latest 2026 notes (Athletics / ESPN):\n• Four Yellow Jackets Accept All-Star Game Invites — Thomas, Carney, Lightsey and Walker to represent Georgia Tech in postseason showcases\n• Kam Craft hits 6 3s, scores 20 to help Georgia Tech beat Longwood 84-74\n• Longwood Lancers travel to take on the Georgia Tech Yellow Jackets\n• Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech\n• Butler takes on Georgia Tech\nOpen Home for the full news list.",
       "links": [
         {
-          "label": "Jones with 17, Walker with 16 lead Butler to 76-68 victory over Georgia Tech",
-          "href": "http://www.espn.com/ncb/recap?gameId=401902286"
+          "label": "Four Yellow Jackets Accept All-Star Game Invites",
+          "href": "https://ramblinwreck.com/news/2026/12/23/four-yellow-jackets-accept-all-star-game-invites"
         },
         {
-          "label": "Butler takes on Georgia Tech",
-          "href": "http://www.espn.com/ncb/preview?gameId=401902286"
+          "label": "Kam Craft hits 6 3s, scores 20 to help Georgia Tech beat Longwood 84-74",
+          "href": "http://www.espn.com/ncb/recap?gameId=401920314"
         },
         {
-          "label": "PHOTOS: Bobby Dodd Stadium Renovation Progress",
-          "href": "https://ramblinwreck.com/news/2026/12/18/photos-bds-renovation-progress-121826"
+          "label": "Longwood Lancers travel to take on the Georgia Tech Yellow Jackets",
+          "href": "http://www.espn.com/ncb/preview?gameId=401920314"
         }
       ],
       "followUps": [
